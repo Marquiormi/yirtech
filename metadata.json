@@ -1,0 +1,6 @@
+{
+  "name": "YIRTECH - Soluciones Solares Fotovoltaicas",
+  "description": "Soluciones de energía solar fotovoltaica y sistemas híbridos de respaldo con baterías de litio para hogares y empresas en Ecuador. Miembros de BIPV Global.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
