@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Sun, Layers, Cpu, Battery, Home, Zap, ArrowRight, CheckCircle2 } from 'lucide-react';
+import hybridBatteryImg from '../assets/images/hybrid_solar_battery_unbranded_1794945191263.jpg';
 
 export const HybridSystemDiagram: React.FC = () => {
   const [activeMode, setActiveMode] = useState<'modo1' | 'modo2'>('modo1');
@@ -149,11 +150,11 @@ export const HybridSystemDiagram: React.FC = () => {
             {/* Right: Technical Photo of Hybrid Equipment */}
             <div className="lg:col-span-5 relative rounded-2xl overflow-hidden border border-sky-800/50 shadow-xl group">
               <img
-                src="/src/assets/images/hybrid_solar_battery_unbranded_1794945191263.jpg"
-                alt="Inversor Híbrido y Batería de Litio Yirtech"
-                className="w-full h-64 sm:h-72 object-cover group-hover:scale-105 transition-transform duration-500"
-                referrerPolicy="no-referrer"
-              />
+  src={hybridBatteryImg}
+  alt="Inversor Híbrido y Batería de Litio Yirtech"
+  className="w-full h-64 sm:h-72 object-cover group-hover:scale-105 transition-transform duration-500"
+  referrerPolicy="no-referrer"
+/>
               <div className="absolute inset-0 bg-gradient-to-t from-[#0b1a36] via-[#0b1a36]/30 to-transparent"></div>
               <div className="absolute bottom-3 left-3 right-3 p-3 rounded-xl bg-[#09152b]/90 border border-sky-800/40 text-xs flex items-center justify-between">
                 <div>
