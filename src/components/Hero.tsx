@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Shield, Zap, ArrowRight, Sun, BatteryCharging, CheckCircle2, AlertTriangle, Activity } from 'lucide-react';
+import heroSolarImg from '../assets/images/hero_solar_ecuador_1794440904299.jpg';
 
 interface HeroProps {
   onOpenQuote: () => void;
@@ -101,12 +102,12 @@ export const Hero: React.FC<HeroProps> = ({ onOpenQuote, onOpenCalculator }) => 
           {/* Right Column: Hero Visual Asset + Live Outage Simulator */}
           <div className="lg:col-span-5 space-y-4">
             <div className="relative rounded-2xl overflow-hidden border border-sky-800/50 shadow-2xl group">
-              <img
-                src="/src/assets/images/hero_solar_ecuador_1794440904299.jpg"
-                alt="Instalación Solar Fotovoltaica con Respaldo Yirtech en Ecuador"
-                className="w-full h-[340px] sm:h-[400px] object-cover transition-transform duration-700 group-hover:scale-105"
-                referrerPolicy="no-referrer"
-              />
+             <img
+  src={heroSolarImg}
+  alt="Instalación Solar Fotovoltaica con Respaldo Yirtech en Ecuador"
+  className="w-full h-[340px] sm:h-[400px] object-cover transition-transform duration-700 group-hover:scale-105"
+  referrerPolicy="no-referrer"
+/>
               <div className="absolute inset-0 bg-gradient-to-t from-[#0b1a36] via-[#0b1a36]/40 to-transparent"></div>
 
               {/* Float badge: BIPV Global member & Status */}
