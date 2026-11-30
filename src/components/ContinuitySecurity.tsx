@@ -1,5 +1,7 @@
 import React, { useState } from 'react';
 import { Home, Building2, Shield, Wifi, Snowflake, Video, Server, Network, KeyRound } from 'lucide-react';
+import homeBackupImg from '../assets/images/home_backup_security_1794440905845.jpg';
+
 
 export const ContinuitySecurity: React.FC = () => {
   const [activeTab, setActiveTab] = useState<'hogar' | 'empresa'>('hogar');
@@ -53,12 +55,14 @@ export const ContinuitySecurity: React.FC = () => {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center animate-in fade-in duration-300">
             {/* Left: Real Photography of Home in Blackout */}
             <div className="lg:col-span-6 relative rounded-3xl overflow-hidden border border-sky-800/50 shadow-2xl group">
-              <img
-                src="/src/assets/images/home_backup_security_1794440905845.jpg"
-                alt="Familia disfrutando de luz y energía durante un apagón con YIRTECH"
-                className="w-full h-80 sm:h-96 object-cover group-hover:scale-105 transition-transform duration-700"
-                referrerPolicy="no-referrer"
-              />
+             
+
+<img
+  src={homeBackupImg}
+  alt="Familia disfrutando de luz y energía durante un apagón con YIRTECH"
+  className="w-full h-80 sm:h-96 object-cover group-hover:scale-105 transition-transform duration-700"
+  referrerPolicy="no-referrer"
+/>
               <div className="absolute inset-0 bg-gradient-to-t from-[#0b1a36] via-[#0b1a36]/30 to-transparent"></div>
               <div className="absolute bottom-4 left-4 right-4 p-4 rounded-2xl bg-[#09152b]/90 border border-sky-800/40 backdrop-blur-md">
                 <div className="text-xs font-bold text-sky-400 uppercase tracking-wider mb-1">
